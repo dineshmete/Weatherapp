@@ -26,3 +26,8 @@ pip install streamlit requests
 streamlit run app.py
 
 
+Open from Your Laptop
+
+http://localhost:8501
+
+http://192.168.1.2:8501
